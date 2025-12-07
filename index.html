@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cancer Awareness & Donation Platform - Supporting patients with hope and healing. Track donations and make a difference.">
+    <title>Cancer Awareness & Donation Platform | Hope & Healing</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-ribbon"></i>
+                Hope & Healing
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+                <li><a href="#quotes" class="nav-link">Inspiration</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Left Side - Text Content -->
+                <div class="hero-text">
+                    <h1>
+                        Together We <span class="highlight">Fight</span><br>
+                        For A <span class="highlight">Cancer-Free</span><br>
+                        Future
+                    </h1>
+                    <p>
+                        Join our mission to support cancer patients and their families. 
+                        Every contribution brings hope, healing, and a step closer to a cure.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-hand-holding-heart"></i>
+                            Donate Now
+                        </a>
+                        <a href="#dashboard" class="btn btn-secondary">
+                            <i class="fas fa-chart-line"></i>
+                            View Impact
+                        </a>
+                    </div>
+
+                    <!-- Statistics Cards -->
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <i class="fas fa-hand-holding-heart"></i>
+                            <div class="stat-number" data-target="3250000" data-rupee>₹0</div>
+                            <div class="stat-label">Total Raised</div>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-users"></i>
+                            <div class="stat-number" data-target="1547">0</div>
+                            <div class="stat-label">Donors</div>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-heart"></i>
+                            <div class="stat-number" data-target="850">0</div>
+                            <div class="stat-label">Lives Impacted</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side - Image -->
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=800&h=600&fit=crop" alt="Cancer Awareness" loading="eager">
+                    </div>
+                    
+                    <!-- Floating Cards -->
+                    <div class="floating-card">
+                        <i class="fas fa-hospital"></i>
+                        <span>450+ Treatments</span>
+                    </div>
+                    <div class="floating-card">
+                        <i class="fas fa-shield-heart"></i>
+                        <span>95% Success Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Donation Dashboard</h2>
+                <p class="section-subtitle">Track our impact and see how your contributions are making a difference</p>
+            </div>
+
+            <!-- Dashboard Cards Grid -->
+            <div class="dashboard-grid scroll-reveal">
+                <div class="dashboard-card total-donations">
+                    <div class="card-icon">
+                        <i class="fas fa-hand-holding-dollar"></i>
+                    </div>
+                    <h3 class="card-title">Total Donations</h3>
+                    <div class="card-value">₹0</div>
+                    <p class="card-subtitle positive">
+                        <i class="fas fa-arrow-up"></i> 23% from last month
+                    </p>
+                </div>
+
+                <div class="dashboard-card total-donors">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="card-title">Total Donors</h3>
+                    <div class="card-value">0</div>
+                    <p class="card-subtitle positive">
+                        <i class="fas fa-arrow-up"></i> 156 new this month
+                    </p>
+                </div>
+
+                <div class="dashboard-card avg-donation">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="card-title">Average Donation</h3>
+                    <div class="card-value">₹0</div>
+                    <p class="card-subtitle">
+                        Per donor contribution
+                    </p>
+                </div>
+
+                <div class="dashboard-card monthly-goal">
+                    <div class="card-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="card-title">Monthly Goal</h3>
+                    <div class="card-value">0%</div>
+                    <p class="card-subtitle">
+                        Target: ₹50,00,000
+                    </p>
+                </div>
+            </div>
+
+            <!-- Chart Section -->
+            <div class="chart-section scroll-reveal">
+                <div class="chart-header">
+                    <h3>Donation Trends</h3>
+                    <p>Monthly donation growth over the past year</p>
+                </div>
+                <canvas id="donationChart"></canvas>
+            </div>
+
+            <!-- Recent Donors Table -->
+            <div class="donors-section scroll-reveal">
+                <h3>Recent Generous Donors</h3>
+                <table class="donors-table">
+                    <thead>
+                        <tr>
+                            <th>Donor Name</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quotes Section -->
+    <section id="quotes" class="quotes-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Words of Inspiration</h2>
+                <p class="section-subtitle">Find strength and motivation in these powerful quotes</p>
+            </div>
+
+            <div class="quotes-container">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have questions or want to make a donation? We'd love to hear from you</p>
+            </div>
+
+            <div class="contact-container">
+                <form class="contact-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">
+                                <i class="fas fa-user"></i>
+                                Full Name
+                            </label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                Email Address
+                            </label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">
+                                <i class="fas fa-phone"></i>
+                                Phone Number
+                            </label>
+                            <input type="tel" id="phone" name="phone" placeholder="9876543210" required>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">
+                                <i class="fas fa-tag"></i>
+                                Subject
+                            </label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="donation">Make a Donation</option>
+                                <option value="volunteer">Volunteer Opportunity</option>
+                                <option value="support">Need Support</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-group" style="grid-column: 1 / -1;">
+                            <label for="message">
+                                <i class="fas fa-message"></i>
+                                Message
+                            </label>
+                            <textarea id="message" name="message" placeholder="Tell us how we can help..." rows="5" required></textarea>
+                            <span class="error-message"></span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+
+                    <div class="success-message">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Thank you! Your message has been sent successfully. We'll get back to you soon.</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Hope & Healing - Cancer Awareness Platform. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart" style="color: #ef4444;"></i> for a cancer-free future</p>
+                <p>
+                    <a href="#home">Privacy Policy</a> • 
+                    <a href="#home">Terms of Service</a> • 
+                    <a href="#contact">Contact Us</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
